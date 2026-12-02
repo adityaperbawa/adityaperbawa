@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="64" viewBox="0 0 640 64">
+  <style>
+    .t {
+      font-family: Poppins, 'Segoe UI', Arial, sans-serif;
+      font-size: 28px;
+      font-weight: 600;
+    }
+    /* Line 1: Never Stop Learning (green) — 0s to 4s */
+    .c1 { animation: c1 12s steps(20) infinite; }
+    @keyframes c1 {
+      0% { clip-path: inset(0 100% 0 0); }
+      13.33% { clip-path: inset(0 0% 0 0); }
+      100% { clip-path: inset(0 0% 0 0); }
+    }
+    .v1 { animation: v1 12s linear infinite; }
+    @keyframes v1 {
+      0%, 26.66% { opacity: 1; }
+      33.33%, 100% { opacity: 0; }
+    }
+    /* Line 2: Full Stack Developer (yellow) — 4s to 8s */
+    .c2 { animation: c2 12s steps(20) infinite; }
+    @keyframes c2 {
+      0%, 33.33% { clip-path: inset(0 100% 0 0); }
+      46.66% { clip-path: inset(0 0% 0 0); }
+      100% { clip-path: inset(0 0% 0 0); }
+    }
+    .v2 { animation: v2 12s linear infinite; }
+    @keyframes v2 {
+      0%, 33.33% { opacity: 0; }
+      33.34%, 60% { opacity: 1; }
+      66.66%, 100% { opacity: 0; }
+    }
+    /* Line 3: Software Engineer (cyan) — 8s to 12s */
+    .c3 { animation: c3 12s steps(17) infinite; }
+    @keyframes c3 {
+      0%, 66.66% { clip-path: inset(0 100% 0 0); }
+      80% { clip-path: inset(0 0% 0 0); }
+      100% { clip-path: inset(0 0% 0 0); }
+    }
+    .v3 { animation: v3 12s linear infinite; }
+    @keyframes v3 {
+      0%, 66.66% { opacity: 0; }
+      66.67%, 93.33% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+  </style>
+  <rect x="2" y="2" width="636" height="60" rx="12" fill="#000000"/>
+  <g class="v1"><g class="c1"><text class="t" x="320" y="41" fill="#18d26e" text-anchor="middle">Never Stop Learning</text></g></g>
+  <g class="v2"><g class="c2"><text class="t" x="320" y="41" fill="#F7DF1E" text-anchor="middle">Full Stack Developer</text></g></g>
+  <g class="v3"><g class="c3"><text class="t" x="320" y="41" fill="#61DAFB" text-anchor="middle">Software Engineer</text></g></g>
+</svg>

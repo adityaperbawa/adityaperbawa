@@ -4,7 +4,7 @@
 
 <div align="center">
   <h1>Hello World 👋</h1>
-  <p>Full Stack Developer • Software Engineer</p>
+  <img src="img/typing.svg" alt="Never Stop Learning, Full Stack Developer, Software Engineer" />
 </div>
 
 ### 📊 GitHub Stats
@@ -49,3 +49,5 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=18d26e&height=120&section=footer" alt="" width="100%" />
