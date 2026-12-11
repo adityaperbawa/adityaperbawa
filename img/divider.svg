@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="24" viewBox="0 0 640 24">
+  <line x1="20" y1="12" x2="620" y2="12" stroke="#2563eb" stroke-width="2" stroke-opacity="0.35"/>
+  <circle cx="280" cy="12" r="5" fill="#2563eb">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="320" cy="12" r="5" fill="#3b82f6">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="360" cy="12" r="5" fill="#60a5fa">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
