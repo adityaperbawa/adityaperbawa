@@ -15,7 +15,7 @@
   <!-- Skillicons (Ikon Kotak) -->
   <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,py,mysql,git" alt="My Skills Icons" />
   <br>
-  <img src="https://skillicons.dev/icons?i=linux,codeigniter,java,dart,flutter,c,cpp,cs,go,react,arduino" alt="More Skills Icons" />
+  <img src="https://skillicons.dev/icons?i=linux,java,dart,flutter,c,cpp,cs,go,react,arduino" alt="More Skills Icons" />
 </p>
 
 <p align="center">
